@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Environment variables (NEVER commit secrets)
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Production builds & logs
+frontend/dist/
+build/
+npm-debug.log*
+.DS_Store
